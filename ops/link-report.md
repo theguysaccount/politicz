@@ -1,6 +1,6 @@
 # Link report
 
-Checked 2026-11-16T17:27:52Z: 186 URLs from `politicz-data.js`. 138 ok, 48 unverified (the server refused an automated check), 0 broken.
+Checked 2026-11-30T20:30:33Z: 186 URLs from `politicz-data.js`. 137 ok, 49 unverified (the server refused an automated check), 0 broken.
 
 Written by `ops/link_check.py` (weekly workflow `link-check.yml`). Fix a broken entry in `politicz-data.js`; the state pages under `state/` carry the same URLs.
 
@@ -8,7 +8,7 @@ Written by `ops/link_check.py` (weekly workflow `link-check.yml`). Fix a broken 
 
 None.
 
-## Unverified (48)
+## Unverified (49)
 
 | Kind | Entry | URL | Answer |
 |---|---|---|---|
@@ -23,6 +23,7 @@ None.
 | city calendar | Henderson, NV | https://www.cityofhenderson.com/government/public-meeting-agendas | HTTP 403 HTTP 403 |
 | city calendar | Oklahoma City, OK | https://www.okc.gov/Government/Public-Meetings-and-Agendas/Public-Meeting-Calendar | HTTP 403 HTTP 403 |
 | city calendar | Sioux Falls, SD | https://www.siouxfalls.gov/government/council/council-meetings-agendas | HTTP 403 HTTP 403 |
+| city calendar | Memphis, TN | https://memphistn.gov/city-council-meeting-agenda/ | HTTP 403 HTTP 403 |
 | city calendar | Arlington, TX | https://www.arlingtontx.gov/Government/Meetings-Agendas/City-Council-Meeting-Schedule/City-Council-Calendar | HTTP 403 HTTP 403 |
 | city calendar | Irving, TX | https://irvingtx.gov/index.php?section=public-meetings-calendar | HTTP 403 HTTP 403 |
 | city calendar | Lubbock, TX | https://www.mylubbock.us/AgendaCenter/City-Council-52/ | HTTP 403 HTTP 403 |

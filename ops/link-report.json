@@ -1,8 +1,8 @@
 {
- "checked_at": "2026-11-16T17:27:52Z",
+ "checked_at": "2026-11-30T20:30:33Z",
  "summary": {
-  "ok": 138,
-  "unverified": 48,
+  "ok": 137,
+  "unverified": 49,
   "broken": 0,
   "total": 186
  },
@@ -876,9 +876,9 @@
    "id": "TN/Memphis",
    "name": "Memphis, TN",
    "url": "https://memphistn.gov/city-council-meeting-agenda/",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "unverified",
+   "status": 403,
+   "detail": "HTTP 403"
   },
   {
    "kind": "city calendar",
