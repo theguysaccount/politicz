@@ -1,14 +1,85 @@
 # Link report
 
-Checked 2026-11-30T20:30:33Z: 186 URLs from `politicz-data.js`. 137 ok, 49 unverified (the server refused an automated check), 0 broken.
+Checked 2026-12-07T21:01:31Z: 186 URLs from `politicz-data.js`. 68 ok, 48 unverified (the server refused an automated check), 70 broken.
 
 Written by `ops/link_check.py` (weekly workflow `link-check.yml`). Fix a broken entry in `politicz-data.js`; the state pages under `state/` carry the same URLs.
 
-## Broken (0)
+## Broken (70)
 
-None.
+| Kind | Entry | URL | Answer |
+|---|---|---|---|
+| city calendar | Huntsville, AL | https://huntsvilleal.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Glendale, AZ | https://glendale-az.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Mesa, AZ | https://mesa.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Phoenix, AZ | https://phoenix.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Chula Vista, CA | https://chulavista.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Fontana, CA | https://fontana.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Fresno, CA | https://fresno.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Long Beach, CA | https://longbeach.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Oakland, CA | https://oakland.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Riverside, CA | https://riversideca.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Sacramento, CA | https://sacramento.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | San Francisco, CA | https://sfgov.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | San Jose, CA | https://sanjose.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Stockton, CA | https://stockton.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Colorado Springs, CO | https://coloradosprings.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Denver, CO | https://denver.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Jacksonville, FL | https://jaxcityc.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Miami, FL | https://miamifl.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Port St. Lucie, FL | https://psl.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Atlanta, GA | https://atlantaga.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Lexington, KY | https://lexington.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Louisville, KY | https://louisville.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | New Orleans, LA | https://cityofno.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Boston, MA | https://boston.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Baltimore, MD | https://baltimore.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Detroit, MI | https://detroit.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Minneapolis, MN | https://minneapolismn.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | St. Paul, MN | https://stpaul.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Kansas City, MO | https://kansascity.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Charlotte, NC | https://charlottenc.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Fayetteville, NC | https://cityoffayetteville.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Greensboro, NC | https://greensboro.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Winston-Salem, NC | https://winston-salem.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Newark, NJ | https://newark.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Albuquerque, NM | https://cabq.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | New York, NY | https://nyc.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Rochester, NY | https://cityofrochester.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Yonkers, NY | https://yonkersny.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Cincinnati, OH | https://cincinnatioh.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Cleveland, OH | https://cityofcleveland.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Columbus, OH | https://columbus.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Toledo, OH | https://toledo.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Philadelphia, PA | https://phila.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Pittsburgh, PA | https://pittsburgh.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Nashville, TN | https://nashville.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Austin, TX | https://austintexas.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Corpus Christi, TX | https://corpuschristi.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Dallas, TX | https://cityofdallas.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | El Paso, TX | https://elpasotexas.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Fort Worth, TX | https://fortworthgov.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Grand Prairie, TX | https://grandprairie.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Laredo, TX | https://cityoflaredo.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | McKinney, TX | https://mckinney.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Plano, TX | https://plano.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | San Antonio, TX | https://sanantonio.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Richmond, VA | https://richmondva.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Seattle, WA | https://seattle.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Tacoma, WA | https://cityoftacoma.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Madison, WI | https://madison.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| city calendar | Milwaukee, WI | https://milwaukee.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| county calendar | Los Angeles County, CA | https://lacounty.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| county calendar | Riverside County, CA | https://riversidecountyca.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| county calendar | San Bernardino County, CA | https://sanbernardino.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| county calendar | Broward County, FL | https://broward.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| county calendar | Hillsborough County, FL | https://hillsboroughcounty.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| county calendar | Miami-Dade County, FL | https://miamidade.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| county calendar | Cook County, IL | https://cook-county.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| county calendar | Montgomery County, MD | https://montgomerycountymd.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| county calendar | Prince George's County, MD | https://princegeorgescountymd.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
+| county calendar | King County, WA | https://kingcounty.legistar.com/Calendar.aspx | ConnectionResetError: [Errno 104] Connection reset by peer |
 
-## Unverified (49)
+## Unverified (48)
 
 | Kind | Entry | URL | Answer |
 |---|---|---|---|
@@ -23,7 +94,6 @@ None.
 | city calendar | Henderson, NV | https://www.cityofhenderson.com/government/public-meeting-agendas | HTTP 403 HTTP 403 |
 | city calendar | Oklahoma City, OK | https://www.okc.gov/Government/Public-Meetings-and-Agendas/Public-Meeting-Calendar | HTTP 403 HTTP 403 |
 | city calendar | Sioux Falls, SD | https://www.siouxfalls.gov/government/council/council-meetings-agendas | HTTP 403 HTTP 403 |
-| city calendar | Memphis, TN | https://memphistn.gov/city-council-meeting-agenda/ | HTTP 403 HTTP 403 |
 | city calendar | Arlington, TX | https://www.arlingtontx.gov/Government/Meetings-Agendas/City-Council-Meeting-Schedule/City-Council-Calendar | HTTP 403 HTTP 403 |
 | city calendar | Irving, TX | https://irvingtx.gov/index.php?section=public-meetings-calendar | HTTP 403 HTTP 403 |
 | city calendar | Lubbock, TX | https://www.mylubbock.us/AgendaCenter/City-Council-52/ | HTTP 403 HTTP 403 |

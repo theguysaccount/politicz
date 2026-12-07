@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-11-30T20:30:33Z",
+ "checked_at": "2026-12-07T21:01:31Z",
  "summary": {
-  "ok": 137,
-  "unverified": 49,
-  "broken": 0,
+  "ok": 68,
+  "unverified": 48,
+  "broken": 70,
   "total": 186
  },
  "entries": [
@@ -21,9 +21,9 @@
    "id": "AL/Huntsville",
    "name": "Huntsville, AL",
    "url": "https://huntsvilleal.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -57,27 +57,27 @@
    "id": "AZ/Glendale",
    "name": "Glendale, AZ",
    "url": "https://glendale-az.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "AZ/Mesa",
    "name": "Mesa, AZ",
    "url": "https://mesa.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "AZ/Phoenix",
    "name": "Phoenix, AZ",
    "url": "https://phoenix.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -120,18 +120,18 @@
    "id": "CA/Chula Vista",
    "name": "Chula Vista, CA",
    "url": "https://chulavista.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "CA/Fontana",
    "name": "Fontana, CA",
    "url": "https://fontana.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -147,9 +147,9 @@
    "id": "CA/Fresno",
    "name": "Fresno, CA",
    "url": "https://fresno.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -165,9 +165,9 @@
    "id": "CA/Long Beach",
    "name": "Long Beach, CA",
    "url": "https://longbeach.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -201,27 +201,27 @@
    "id": "CA/Oakland",
    "name": "Oakland, CA",
    "url": "https://oakland.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "CA/Riverside",
    "name": "Riverside, CA",
    "url": "https://riversideca.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "CA/Sacramento",
    "name": "Sacramento, CA",
    "url": "https://sacramento.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -246,18 +246,18 @@
    "id": "CA/San Francisco",
    "name": "San Francisco, CA",
    "url": "https://sfgov.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "CA/San Jose",
    "name": "San Jose, CA",
    "url": "https://sanjose.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -282,9 +282,9 @@
    "id": "CA/Stockton",
    "name": "Stockton, CA",
    "url": "https://stockton.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -300,18 +300,18 @@
    "id": "CO/Colorado Springs",
    "name": "Colorado Springs, CO",
    "url": "https://coloradosprings.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "CO/Denver",
    "name": "Denver, CO",
    "url": "https://denver.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -345,18 +345,18 @@
    "id": "FL/Jacksonville",
    "name": "Jacksonville, FL",
    "url": "https://jaxcityc.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "FL/Miami",
    "name": "Miami, FL",
    "url": "https://miamifl.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -372,9 +372,9 @@
    "id": "FL/Port St. Lucie",
    "name": "Port St. Lucie, FL",
    "url": "https://psl.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -408,9 +408,9 @@
    "id": "GA/Atlanta",
    "name": "Atlanta, GA",
    "url": "https://atlantaga.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -498,18 +498,18 @@
    "id": "KY/Lexington",
    "name": "Lexington, KY",
    "url": "https://lexington.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "KY/Louisville",
    "name": "Louisville, KY",
    "url": "https://louisville.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -525,18 +525,18 @@
    "id": "LA/New Orleans",
    "name": "New Orleans, LA",
    "url": "https://cityofno.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "MA/Boston",
    "name": "Boston, MA",
    "url": "https://boston.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -552,45 +552,45 @@
    "id": "MD/Baltimore",
    "name": "Baltimore, MD",
    "url": "https://baltimore.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "MI/Detroit",
    "name": "Detroit, MI",
    "url": "https://detroit.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "MN/Minneapolis",
    "name": "Minneapolis, MN",
    "url": "https://minneapolismn.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "MN/St. Paul",
    "name": "St. Paul, MN",
    "url": "https://stpaul.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "MO/Kansas City",
    "name": "Kansas City, MO",
    "url": "https://kansascity.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -606,9 +606,9 @@
    "id": "NC/Charlotte",
    "name": "Charlotte, NC",
    "url": "https://charlottenc.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -624,18 +624,18 @@
    "id": "NC/Fayetteville",
    "name": "Fayetteville, NC",
    "url": "https://cityoffayetteville.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "NC/Greensboro",
    "name": "Greensboro, NC",
    "url": "https://greensboro.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -651,9 +651,9 @@
    "id": "NC/Winston-Salem",
    "name": "Winston-Salem, NC",
    "url": "https://winston-salem.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -687,18 +687,18 @@
    "id": "NJ/Newark",
    "name": "Newark, NJ",
    "url": "https://newark.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "NM/Albuquerque",
    "name": "Albuquerque, NM",
    "url": "https://cabq.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -750,63 +750,63 @@
    "id": "NY/New York",
    "name": "New York, NY",
    "url": "https://nyc.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "NY/Rochester",
    "name": "Rochester, NY",
    "url": "https://cityofrochester.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "NY/Yonkers",
    "name": "Yonkers, NY",
    "url": "https://yonkersny.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "OH/Cincinnati",
    "name": "Cincinnati, OH",
    "url": "https://cincinnatioh.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "OH/Cleveland",
    "name": "Cleveland, OH",
    "url": "https://cityofcleveland.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "OH/Columbus",
    "name": "Columbus, OH",
    "url": "https://columbus.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "OH/Toledo",
    "name": "Toledo, OH",
    "url": "https://toledo.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -840,18 +840,18 @@
    "id": "PA/Philadelphia",
    "name": "Philadelphia, PA",
    "url": "https://phila.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "PA/Pittsburgh",
    "name": "Pittsburgh, PA",
    "url": "https://pittsburgh.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -876,18 +876,18 @@
    "id": "TN/Memphis",
    "name": "Memphis, TN",
    "url": "https://memphistn.gov/city-council-meeting-agenda/",
-   "result": "unverified",
-   "status": 403,
-   "detail": "HTTP 403"
+   "result": "ok",
+   "status": 200,
+   "detail": ""
   },
   {
    "kind": "city calendar",
    "id": "TN/Nashville",
    "name": "Nashville, TN",
    "url": "https://nashville.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -912,45 +912,45 @@
    "id": "TX/Austin",
    "name": "Austin, TX",
    "url": "https://austintexas.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "TX/Corpus Christi",
    "name": "Corpus Christi, TX",
    "url": "https://corpuschristi.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "TX/Dallas",
    "name": "Dallas, TX",
    "url": "https://cityofdallas.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "TX/El Paso",
    "name": "El Paso, TX",
    "url": "https://elpasotexas.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "TX/Fort Worth",
    "name": "Fort Worth, TX",
    "url": "https://fortworthgov.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -975,9 +975,9 @@
    "id": "TX/Grand Prairie",
    "name": "Grand Prairie, TX",
    "url": "https://grandprairie.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -1002,9 +1002,9 @@
    "id": "TX/Laredo",
    "name": "Laredo, TX",
    "url": "https://cityoflaredo.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -1020,27 +1020,27 @@
    "id": "TX/McKinney",
    "name": "McKinney, TX",
    "url": "https://mckinney.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "TX/Plano",
    "name": "Plano, TX",
    "url": "https://plano.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "TX/San Antonio",
    "name": "San Antonio, TX",
    "url": "https://sanantonio.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -1074,9 +1074,9 @@
    "id": "VA/Richmond",
    "name": "Richmond, VA",
    "url": "https://richmondva.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -1092,9 +1092,9 @@
    "id": "WA/Seattle",
    "name": "Seattle, WA",
    "url": "https://seattle.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
@@ -1110,117 +1110,117 @@
    "id": "WA/Tacoma",
    "name": "Tacoma, WA",
    "url": "https://cityoftacoma.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "WI/Madison",
    "name": "Madison, WI",
    "url": "https://madison.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "city calendar",
    "id": "WI/Milwaukee",
    "name": "Milwaukee, WI",
    "url": "https://milwaukee.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "county calendar",
    "id": "CA/Los Angeles County",
    "name": "Los Angeles County, CA",
    "url": "https://lacounty.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "county calendar",
    "id": "CA/Riverside County",
    "name": "Riverside County, CA",
    "url": "https://riversidecountyca.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "county calendar",
    "id": "CA/San Bernardino County",
    "name": "San Bernardino County, CA",
    "url": "https://sanbernardino.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "county calendar",
    "id": "FL/Broward County",
    "name": "Broward County, FL",
    "url": "https://broward.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "county calendar",
    "id": "FL/Hillsborough County",
    "name": "Hillsborough County, FL",
    "url": "https://hillsboroughcounty.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "county calendar",
    "id": "FL/Miami-Dade County",
    "name": "Miami-Dade County, FL",
    "url": "https://miamidade.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "county calendar",
    "id": "IL/Cook County",
    "name": "Cook County, IL",
    "url": "https://cook-county.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "county calendar",
    "id": "MD/Montgomery County",
    "name": "Montgomery County, MD",
    "url": "https://montgomerycountymd.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "county calendar",
    "id": "MD/Prince George's County",
    "name": "Prince George's County, MD",
    "url": "https://princegeorgescountymd.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "county calendar",
    "id": "WA/King County",
    "name": "King County, WA",
    "url": "https://kingcounty.legistar.com/Calendar.aspx",
-   "result": "ok",
-   "status": 200,
-   "detail": ""
+   "result": "broken",
+   "status": 0,
+   "detail": "ConnectionResetError: [Errno 104] Connection reset by peer"
   },
   {
    "kind": "statute",
