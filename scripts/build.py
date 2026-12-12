@@ -7,7 +7,7 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index.html', 'law.html', 'test.html', 'thesis.html']
+PAGES = ['index.html', 'law.html', 'lead.html', 'test.html', 'thesis.html']
 
 class Page(HTMLParser):
     def __init__(self, text):
