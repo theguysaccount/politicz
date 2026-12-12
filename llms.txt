@@ -7,4 +7,5 @@
 - [Home](https://politicz.org/): Main Politicz civic hub.
 - [Thesis](https://politicz.org/thesis.html): Overview of the Politicz thesis.
 - [Law](https://politicz.org/law.html): Ballot access and direct-democracy law reference.
+- [Lead a Mission](https://politicz.org/lead.html): Steward and civic builder recruitment funnel linking to https://rsio.org/vision#join and https://persist.org/apply-to-cofoundathon.
 - [States](https://politicz.org/state/): State-by-state guides across all 50 states and DC.

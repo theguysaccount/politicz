@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Politicz — Your city. Your voice. Your move.</title>
+    <title>Politicz — Local Government Rules, Cities &amp; Civic Action</title>
     <meta
       name="description"
-      content="Find your local government, understand the rules for taking part, and turn something you care about into one practical next step."
+      content="Find your local government, check open meetings &amp; public-comment laws for all 50 US states and DC, and turn civic ideas into practical next steps."
     />
     <link rel="canonical" href="https://politicz.org/" />
     <link
@@ -88,6 +88,39 @@
 }
     </script>
     <script defer src="https://rsio.org/vital.js"></script>
+    <script defer src="https://rsio-capi.cuelayer.workers.dev/p.js?site=politicz.org"></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I find my local city council, county board, and meeting rules?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter your address or ZIP code in the Politicz lookup on the home page to match your jurisdiction and jump to local meeting calendars and representatives."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Politicz cover public-comment and open-meetings statutes for every U.S. state?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Politicz legal directory covers statutory notice periods, comment rights, and open-records laws for all 50 states and the District of Columbia with primary statute links."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I apply to lead a Politicz civic mission or contributor track?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Visit https://politicz.org/lead.html to apply as a mission steward via RSIO Vision or apply to build civic-tech tools via the Persist Ventures Cofoundathon."
+      }
+    }
+  ]
+}
+    </script>
 </head>
   <body class="home">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -115,6 +148,7 @@
           <a href="/#find" data-page="index.html">Find your government</a
           ><a href="/law.html" data-page="law.html">Know your rights</a
           ><a href="/thesis.html" data-page="thesis.html">Our idea</a
+          ><a href="/lead.html" data-page="lead.html">Lead a mission</a
           ><a href="/test.html" data-page="test.html" class="nav-quiz"
             >The local quiz <span aria-hidden="true">↗</span></a
           >
@@ -431,7 +465,39 @@
             </p>
             <div class="why-links">
               <a href="/thesis.html">Read the bigger idea ↗</a
-              ><a href="/test.html">Try the local knowledge quiz ↗</a>
+              ><a href="/test.html">Try the local knowledge quiz ↗</a
+              ><a href="/lead.html">Lead a Politicz mission ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="faq" class="tight faq-section">
+        <div class="wrap">
+          <p class="eyebrow">Frequently Asked</p>
+          <h2>Local participation &amp; stewardship answers.</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>How do I find my local city council, county board, and meeting rules?</summary>
+              <p>Enter your address or ZIP code in the <a href="/#find">Politicz lookup</a> above to match your local jurisdiction and link directly to meeting calendars and representatives.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Does Politicz cover public-comment and open-meetings statutes for every U.S. state?</summary>
+              <p>Yes. The <a href="/law.html">Politicz legal directory</a> covers statutory notice periods, comment rights, and open-records laws for all 50 states and DC with primary statute links.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How can I apply to lead a Politicz civic mission or contributor track?</summary>
+              <p>Visit <a href="/lead.html">Lead a Politicz mission</a> to step forward as a steward via <a href="https://rsio.org/vision#join" data-vital-event="operator_applied">RSIO Vision</a> or apply to build civic infrastructure via <a href="https://persist.org/apply-to-cofoundathon" data-vital-event="operator_applied">Persist Cofoundathon</a>.</p>
+            </details>
+          </div>
+          <div class="lead-banner">
+            <div>
+              <p class="eyebrow">Steward Recruitment</p>
+              <p>Want to lead local civic data coverage, open-meetings verification, or civic product engineering for Politicz?</p>
+            </div>
+            <div class="lead-actions">
+              <a class="button primary" href="/lead.html">Open Steward Funnel <span aria-hidden="true">→</span></a>
+              <a class="button" href="https://rsio.org/vision#join" data-vital-event="operator_applied">RSIO Vision <span aria-hidden="true">↗</span></a>
+              <a class="button" href="https://persist.org/apply-to-cofoundathon" data-vital-event="operator_applied">Cofoundathon <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>
@@ -576,6 +642,7 @@
           <div>
             <a href="/state/">Public comment by state</a
             ><a href="/law.html#method">Sources &amp; method</a
+            ><a href="/lead.html">Lead a mission</a
             ><a href="https://github.com/theguysaccount/politicz"
               >Open source ↗</a
             >
