@@ -1821,3 +1821,60 @@ td .state-table-link {
   color: var(--ink-2);
   line-height: 1.6;
 }
+.sticky-steward-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 45;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--rule);
+  background: color-mix(in srgb, var(--paper, #f7f4ed) 96%, transparent);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 -8px 24px rgba(18, 25, 21, 0.08);
+  transform: translateY(115%);
+  opacity: 0;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+.sticky-steward-bar.is-visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+.sticky-steward-inner {
+  width: min(var(--max, 1140px), 100% - 1rem);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.sticky-steward-copy {
+  font-size: 0.88rem;
+  color: var(--ink, #121915);
+}
+.sticky-steward-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.sticky-steward-actions .button {
+  padding: 0.45rem 0.85rem;
+  font-size: 0.82rem;
+}
+.sticky-steward-close {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.sticky-steward-close:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}

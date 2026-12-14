@@ -1243,4 +1243,42 @@
     var h = (location.hash || "").replace("#", "").toUpperCase();
     if (h && LAW[h]) showLaw(h, true);
   });
+
+  if (location.pathname.indexOf("/lead") !== 0) {
+    var dismissed = false;
+    try {
+      dismissed = sessionStorage.getItem("politicz_bar_dismissed") === "1";
+    } catch (_err) {}
+    if (!dismissed) {
+      var bar = document.createElement("aside");
+      bar.className = "sticky-steward-bar";
+      bar.setAttribute("aria-label", "Civic mission stewardship bar");
+      bar.innerHTML =
+        '<div class="sticky-steward-inner">' +
+        '<div class="sticky-steward-copy"><strong>Build Politicz</strong> — Lead local open-meetings data or civic product shipping.</div>' +
+        '<div class="sticky-steward-actions">' +
+        '<a class="button" href="/lead.html">Steward Brief</a>' +
+        '<a class="button primary" href="https://rsio.org/vision#join" data-vital-event="operator_applied">RSIO Vision ↗</a>' +
+        '<a class="button" href="https://persist.org/apply-to-cofoundathon" data-vital-event="operator_applied">Cofoundathon ↗</a>' +
+        '<button type="button" class="sticky-steward-close" aria-label="Dismiss stewardship bar">×</button>' +
+        "</div>" +
+        "</div>";
+      document.body.appendChild(bar);
+      var syncBar = function () {
+        bar.classList.toggle("is-visible", window.scrollY > 360);
+      };
+      syncBar();
+      window.addEventListener("scroll", syncBar, { passive: true });
+      var closeBtn = bar.querySelector(".sticky-steward-close");
+      if (closeBtn) {
+        closeBtn.addEventListener("click", function () {
+          bar.remove();
+          window.removeEventListener("scroll", syncBar);
+          try {
+            sessionStorage.setItem("politicz_bar_dismissed", "1");
+          } catch (_err) {}
+        });
+      }
+    }
+  }
 })();
