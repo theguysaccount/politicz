@@ -9,6 +9,8 @@
       content="Look up your city council and county board by address, check 50-state &amp; DC open-meeting and public-comment laws, and turn local issues into concrete action."
     />
     <link rel="canonical" href="https://politicz.org/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="alternate" type="text/plain" title="LLMs Guide" href="/llms.txt" />
     <link
       rel="icon"
       type="image/png"
@@ -87,8 +89,22 @@
   "dateModified": "2026-12-14"
 }
     </script>
-    <script defer src="https://rsio.org/vital.js"></script>
+    <script defer src="https://rsio.org/vital.js" data-site="politicz.org"></script>
     <script defer src="https://rsio-capi.cuelayer.workers.dev/p.js?site=politicz.org"></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Politicz",
+      "item": "https://politicz.org/"
+    }
+  ]
+}
+    </script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -651,6 +667,7 @@
             <a href="/state/">Public comment by state</a
             ><a href="/law.html#method">Sources &amp; method</a
             ><a href="/lead.html">Lead a mission</a
+            ><a href="/llms.txt">LLMs Guide</a
             ><a href="https://github.com/theguysaccount/politicz"
               >Open source ↗</a
             >
